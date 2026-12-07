@@ -1,0 +1,61 @@
+OFFICINA
+Lavori, clienti, prezzi e storico di ogni veicolo. Funziona su telefono e su PC.
+
+PUBBLICARLA SU GITHUB (si fa una volta sola)
+
+1. Estrai la cartella dallo zip (tasto destro sullo zip, poi "Estrai tutto").
+2. Vai su github.com e accedi.
+3. In alto a destra premi il simbolo + e poi "New repository".
+4. Nel campo "Repository name" scrivi: officina
+   (tutto minuscolo, senza spazi).
+5. Lascia selezionato "Public". Non toccare altro. Premi "Create repository".
+6. Nella pagina che si apre premi il link "uploading an existing file".
+7. Apri la cartella che hai estratto. Seleziona TUTTO quello che c'è dentro
+   (index.html, manifest.webmanifest, sw.js, la cartella icons, i due file di testo)
+   e trascinalo nella pagina di GitHub.
+   Trascina il contenuto della cartella, non la cartella Officina_Sito.
+   Aspetta che il caricamento finisca. Nella lista deve comparire anche "icons".
+8. Scorri in fondo e premi "Commit changes".
+9. In alto nel repository premi "Settings". Nel menu a sinistra premi "Pages".
+10. Sotto "Branch" scegli "main", e accanto scegli "/ (root)". Premi "Save".
+11. Aspetta 1 o 2 minuti e ricarica la pagina "Pages".
+    In alto compare il link della tua app:
+    https://pietro-dev-hub.github.io/officina/
+12. Apri il link. L'app è pronta.
+
+INSTALLARLA COME APP
+
+Android (Chrome): apri il link, premi i tre puntini in alto a destra, poi "Installa app".
+iPhone (Safari): apri il link, premi il tasto Condividi, poi "Aggiungi alla schermata Home".
+PC (Chrome o Edge): apri il link e premi l'icona di installazione nella barra dell'indirizzo.
+
+COME SI USA
+
+Home: scrivi un lavoro appena lo finisci, oppure fissa un appuntamento.
+Il lavoro si salva solo quando premi "Salva lavoro". Se chiudi la pagina prima, quello che hai scritto resta.
+Archivio: cerchi per nome, targa, codice del ricambio o parole nelle note.
+Organizzazione: agenda, guadagni e spese, confronto dei prezzi e dei tempi, magazzino.
+
+I prezzi li scrivi sempre tu. Quando scegli un lavoro che hai già fatto, sotto la riga compare
+cosa hai chiesto le altre volte (allo stesso cliente, alla stessa targa) e lo riusi con un tocco.
+
+BACKUP (importante)
+
+I dati restano solo nel dispositivo che usi, dentro il browser. Se cambi telefono o cancelli
+i dati del browser, li perdi.
+Ogni tanto apri Impostazioni (icona in alto a destra) e premi "Salva backup".
+Conserva il file in un posto sicuro (email, Drive, WhatsApp a te stesso).
+Per portare i dati dal telefono al PC: salva il backup sul telefono, mandalo al PC,
+poi sul PC apri Impostazioni e premi "Ripristina da un file".
+Il ripristino sostituisce i dati che hai su quel dispositivo. Subito dopo puoi tornare indietro.
+
+AGGIORNARE L'APP IN FUTURO
+
+Nel repository su GitHub premi "Add file", poi "Upload files", trascina i file nuovi e premi "Commit changes".
+I dati non si perdono, perché stanno nel tuo dispositivo e non nei file dell'app.
+
+COSA NON FA
+
+Non emette fatture e non calcola l'IVA. Il campo "Fattura" serve solo per ritrovare il numero.
+Non stampa preventivi o documenti per il cliente.
+Telefono e PC non si sincronizzano da soli: si passa dal file di backup.
